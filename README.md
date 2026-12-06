@@ -20,13 +20,19 @@
   - 崔老师非常认真负责，会尽量去认识班上的每位同学，因此前期点名较多。老师课上讲授细致，经常让同学回答问题，课下也会把PPT发到群里供大家复习。如果课上能跟着老师的节奏一起走，是非常有利于深化对所学知识的理解的。
     > 文 / [PVZ&X](https://github.com/wpj9362)，2026-01
 
-## 教材与线上资源
-<!-- TOML-SECTION: title="教材与线上资源" -->
+## 教材和参考书
+<!-- TOML-SECTION: title="教材和参考书" -->
 
-<!-- TOML-ITEM: id="item-教材与线上资源-1" -->
+<!-- TOML-ITEM: id="item-教材和参考书-1" -->
 
-- ""**逻辑设计基础**（Charles H. Roth,Jr / Larry L. Kinney / 清华大学出版社 / 7版 / textbook）"
-- [潜伏的数逻实验仓库](https://github.com/capoo-fan/class-experiment/tree/main/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF)：相关实验仓库
+- 逻辑设计基础/Charles H. Roth,Jr  Larry L. Kinney 著，解晓萌、杨清洪译-7版-北京：清华大学出版社，2016.1，ISBN:9787302399148
+
+## 网络资源
+<!-- TOML-SECTION: title="网络资源" -->
+
+<!-- TOML-ITEM: id="item-网络资源-1" -->
+
+- [潜伏的数逻实验仓库](https://github.com/capoo-fan/class-experiment/tree/main/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF)
 
 ## 关于考试
 <!-- TOML-SECTION: title="关于考试" -->
@@ -37,16 +43,18 @@
 
 考试成绩出的很慢，需要大海捞人，一个多月才出。
 
-> 文 / [PVZ&X](https://github.com/wpj9362)，2026-01
+> 文 / [criwits](https://github.com/criwits)，2022-06
 
 <!-- TOML-ITEM: id="item-关于考试-2" -->
 
 - 考试题型：24秋和25秋的题型相似，有简答题、分析题、综合设计题（具体参考往年题）。试卷的考点主要集中在老师平时发的PPT上，老师也会把考试范围发给大家供参考，因此需要认真复习PPT的知识点和例题。
 - 2025秋的数字逻辑设计考试，可能是由于变成考试课或者教学评估，难度有所提升，主要体现在试卷题量大，容易写不完。
 
+> 文 / [PVZ&X](https://github.com/wpj9362)，2026-01
+
 <!-- TOML-ITEM: id="item-关于考试-3" -->
 
-25 秋考试难度大幅度提高，且作业是根据正确率扣分的，大家记得认真做作业。
+25 秋考试难度大幅度提高，且作业是根据正确率扣分的，大家记得认真做作业
 
 > 文 / [Cecilia](https://github.com/mircecilia)，2026-01
 
@@ -81,3 +89,5 @@
 <!-- TOML-ITEM: id="item-学习建议-1" -->
 
 不会完全按照课本进行讲授，每年讲授内容也不完全相同，学习请以当年 PPT 为准，教材仅供参考。
+
+> 文 / [criwits](https://github.com/criwits)，2022-06
