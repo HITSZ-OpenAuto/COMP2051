@@ -29,13 +29,16 @@ content = "崔老师非常认真负责，会尽量去认识班上的每位同学
 author = { name = "PVZ&X", link = "https://github.com/wpj9362", date = "2026-01" }
 
 [[sections]]
-title = "教材与线上资源"
+title = "教材和参考书"
 
 [[sections.items]]
-content = """
-- ""**逻辑设计基础**（Charles H. Roth,Jr / Larry L. Kinney / 清华大学出版社 / 7版 / textbook）"
-- [潜伏的数逻实验仓库](https://github.com/capoo-fan/class-experiment/tree/main/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF)：相关实验仓库
-"""
+content = "- 逻辑设计基础/Charles H. Roth,Jr  Larry L. Kinney 著，解晓萌、杨清洪译-7版-北京：清华大学出版社，2016.1，ISBN:9787302399148"
+
+[[sections]]
+title = "网络资源"
+
+[[sections.items]]
+content = "- [潜伏的数逻实验仓库](https://github.com/capoo-fan/class-experiment/tree/main/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF)"
 
 [[sections]]
 title = "关于考试"
@@ -46,16 +49,17 @@ content = """
 
 考试成绩出的很慢，需要大海捞人，一个多月才出。
 """
-author = { name = "PVZ&X", link = "https://github.com/wpj9362", date = "2026-01" }
+author = { name = "criwits", link = "https://github.com/criwits", date = "2022-06" }
 
 [[sections.items]]
 content = """
 - 考试题型：24秋和25秋的题型相似，有简答题、分析题、综合设计题（具体参考往年题）。试卷的考点主要集中在老师平时发的PPT上，老师也会把考试范围发给大家供参考，因此需要认真复习PPT的知识点和例题。
 - 2025秋的数字逻辑设计考试，可能是由于变成考试课或者教学评估，难度有所提升，主要体现在试卷题量大，容易写不完。
 """
+author = { name = "PVZ&X", link = "https://github.com/wpj9362", date = "2026-01" }
 
 [[sections.items]]
-content = "25 秋考试难度大幅度提高，且作业是根据正确率扣分的，大家记得认真做作业。"
+content = "25 秋考试难度大幅度提高，且作业是根据正确率扣分的，大家记得认真做作业"
 author = { name = "Cecilia", link = "https://github.com/mircecilia", date = "2026-01" }
 
 [[sections]]
@@ -86,3 +90,4 @@ title = "学习建议"
 
 [[sections.items]]
 content = "不会完全按照课本进行讲授，每年讲授内容也不完全相同，学习请以当年 PPT 为准，教材仅供参考。"
+author = { name = "criwits", link = "https://github.com/criwits", date = "2022-06" }
